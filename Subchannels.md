@@ -7,7 +7,7 @@
  * A Channel Group Mod uses the `subchannel delete` command.
  * A Server Mod uses the `subchannel delete group` command.
  * The last user in a subchannel leaves it.
- * Activity in the last 10 days falls below a specified global threshold (messages per day). This can be set with `subchannel threshold`
+ * Activity in the last 10 days falls below a specified global threshold (messages per day). This can be set with `subchannel threshold`. There will be a 1 day warning before this happens.
 * Subchannels have gated access. Micromanaging permissions on a user by user basis. 
  * Users may join a subchannel via `subchannel join`.
  * Users may leave a subchannel via `subchannel leave`.
