@@ -21,7 +21,7 @@ Many of the commands of the bot take parameters to control what they do. Command
 ### `~echo <message>`
 Repeats a message in chat.
 ### `~choose <choice(s)>`
-Randomly chooses one of the provided selections.
+Randomly chooses one of the provided selections. Keep in mind that choices are seperate parameters, and thus follow the same [parameter rules](#Parameter Legend) as any other command.
 ### `~invite`
 Provides a link to add the bot to any server.
 ### `~topic`
