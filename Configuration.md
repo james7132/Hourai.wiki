@@ -1,13 +1,35 @@
 0. [Configuration (Using the Bot)](#Configuration (Using the Bot))
  0. [Custom Commands](#Custom Commands)
+   0. [Creating/Editing Custom Commands](#Creating/Editing Custom Commands)
+   0. [Deleting Custom Commands](#Deleting Custom Commands)
+   0. [Adding Randomization](#Adding Randomization)
+   0. [Viewing the source response for a command](#Viewing the source response for a command)
+   0. [Viewing all available custom commands](#Viewing all available custom commands)
  0. [Changing the bot's prefix](#Changing the bot's prefix)
 0. [Configuration (Running the Bot)](#Configuration (Running the Bot))
 
 # Configuration (Using the Bot)
+## Custom Commands
+Custom commands are created through the `~command` command. These are largely harmless `echo` like commands that simply respond with a expected response.
+### Creating/Editing Custom Commands
+The format for creating commands via`command` is `~command <name> <response>`. For example, `~command ping pong` will create a command `~ping`, with the response "pong". Editing commands uses the same interface, running `~command ping pong pong` will edit `~ping` to respond with `pong pong"
+### Deleting Custom Commands
+Running `~command <name>` without a response will delete the command from the server.
+### Adding Randomization
+In the response of custom commands, you can use the syntax `(a|b c|d|...|z)` to randomly select between the available choice. 
+
+Examples of Randomization:
+```
+(dog|cat) => "dog" or "cat".
+(dog|cat)(dog|cat) => "dogdog", "dogcat", "catdog", or "catcat".
+(dog(wolf|cat)|cat) => "dogwolfcat", "dogcatcat", or "cat".
+```
+### Viewing the source response for a command
+To dump the exact source response, as it was written when it was created/edited, use the `~command dump <name>`. It will dump it into chat.
+### Viewing all available custom commands
+`~help` will provide a list of all available custom commands under the `Custom` command group. 
 ## Changing the bot's prefix
 Normally, the bot responds to the standard prefix of `~`. This can be changed, on a per-server level via ``~config prefix`` command. For example `~config prefix ,` will change the bot prefix to `,`, the bot will no longer respond to `~` based commands: `~echo hello world` will not work, but `,echo hello world` will. The prefix is set to only be one character long, and the prefix will only use the first character.
-
-# Custom Commands
 
 # Configuration (Running the Bot)
 Everything regarding how the bot is configured to run is configured via the config JSON file. It must be stored at `/var/bot/hourai/config.json` for production versions. `/var/bot/hourai/test_config.json` is for Debug configurations.
