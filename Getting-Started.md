@@ -11,8 +11,11 @@ This project is currently dependent on pre-release/custom versions of packages:
 
 To build, run `dotnet restore` to restore all dependencies, then run `dotnet build` in the root repository directory to build the project.
 
+To configure/update the connected database, use `dotnet ef database update` in the root directory of the repository to apply migrations to the existing database. If no database exists, it will try to create one.
+
 # Self-Hosting the Bot
 TODO(james7132): Fully Document this  
 * Note this currently only runs on unix based systems that support .NET Core.
 * You will need to be able to build the project from source.
 * A filled in configuration JSON file in `/var/bot/hourai` named `config.json` for release versions, and `test_config.json` for Debug versions. An example configuration file is found as `config_example.json`.
+* The bot requires a MySQL database to connect to. 
