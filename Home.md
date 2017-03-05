@@ -12,7 +12,15 @@ Commands take parameters are separated by spaces (' '). If a parameter you are u
 `Role(s)` - Can be a role's mention,  name, or ID.  
 `Channel(s)` - Can be a channel's mention,  name, or ID.
 
-##Public Commands
+## Standard Commands
+#### `~echo <message>`
+Repeats a message in chat.
+#### `~choose <choice(s)>`
+Randomly chooses one of the provided selections.
+#### `~invite`
+Provides a link to add the bot to any server.
+#### `~topic`
+Repeats the channel topic in chat.
 #### `~avatar <User(s)>`
 Provides a link to the avatar image for all provided users. Tries to get a 512x512 size image, or as large as possible.
 #### `~whois <User>`
@@ -96,6 +104,29 @@ Creates a new channel, open to all users.
 #### `~channel delete <Channel(s)>`
 **Requires:** Manage Channels (user and bot)  
 Deletes all provided channels.
+#### `~temp ban <Time> <User(s)>`
+**Requires:** Ban Members (user and bot)  
+Temporarily bans all provided users from the server. Unbans them after the time is up. The user will be notified by DM, if possible.
+#### `~temp mute <Time> <User(s)>`
+**Requires:** Mute Members (user and bot)  
+Temporarily mutes all provided users. Unmutes them the time is up.
+#### `~temp unmute <Time> <User(s)>`
+**Requires:** Mute Members (user and bot)  
+Temporarily unmutes all provided users. Mutes them the time is up.
+#### `~temp deafen <Time> <User(s)>`
+**Requires:** Deafen Members (user and bot)  
+Temporarily deafens all provided users. Undeafens themr the time is up.
+#### `~temp undeafen <Time> <User(s)>`
+**Requires:** Deafen Members (user and bot)  
+Temporarily undeafens all provided users. Deafens them after the time is up.
+#### `~temp role add <Time> <User(s)>`
+**Requires:** Deafen Members (user and bot)  
+Temporarily adds a role to all provided users. Removes it after the time is up.
+#### `~temp role remove <Time> <User(s)>`
+**Requires:** Deafen Members (user and bot)  
+Temporarily removes a role from all provided users. Adds it back after the time is up.
+|`temp role add <Time> <Role> <User(s)>`|Manage Roles|Temporary `role add`.|
+|`temp role remove <Time> <Role> <User(s)>`|Manage Roles|Temporary `role remove`.|
 
 ### Feeds Module
 All of the commands in this module require the following permissions:
@@ -145,9 +176,10 @@ Saves all current data from the current server into the bot's database.
 Saves all current data from all available servers into the bot's database.
 #### `~blacklist user <+/-> <User>`
 Adds a user to the user blacklist.
+#### `~blacklist server`
+Blacklists the current server from the bot.
 
 ##Planned Commands
-
 ###Feed Module
 |Command|Permissions|Notes|
 |:--|:--|:--|
@@ -161,12 +193,3 @@ Adds a user to the user blacklist.
 |`role give <Role>`|Manage Roles^|Removes the specified user|
 |`role allow <Role>`|Manage Roles|Allows any user to use `role get` to get the specified role|
 |`role disallow <Role>`|Manage Roles|Disallows any user from using `role get` to get the specified role`|
-|`temp ban <Time> <User(s)>`|Ban Members|Temporary `ban`|
-|`temp role add <Time> <Role> <User(s)>`|Manage Roles|Temporary `role add`.|
-|`temp role remove <Time> <Role> <User(s)>`|Manage Roles|Temporary `role remove`.|
-|`temp role nuke <Time> <Role> <User(s)>`|Manage Roles, Manage Server*|Temporary `role nuke`.|
-|`temp mute`|Mute Members|Temporary `mute`|
-|`temp unmute <Time> <User(s)>`|Mute Members|Temporary `unmute`|
-|`temp deafen <Time> <User(s)>`|Deafen Members|Temporary `deafen`|
-|`temp undeafen< Time> <User(s)>`|Deafen Members|Temporary `undeafen`|
-|`temp channel create <Time> <Name>`|Manage Channels|Temporary `channel create`|
