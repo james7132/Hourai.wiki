@@ -141,51 +141,51 @@ The commands all control automatic feed information. They pull information from 
 All of the commands in this module require the following permissions:
 **Requires:** Send Messages (bot 
 **Requires:** Manage Server (user)
-#### `~announce join`
+### `~announce join`
 Starts/stops the bot from announcing users joining the server in the current channel.
-#### `~announce leave`
+### `~announce leave`
 Starts/stops the bot from announcing users leaving/being kicked from the server in the current channel.
-#### `~announce ban`
+### `~announce ban`
 Starts/stops the bot from announcing bans from the server in the current channel.
-#### `~announce voice`
+### `~announce voice`
 Starts/stops the bot from announcing joining/leaving/moving users within voice channels in the current channel.
-#### `~announce stream`
+### `~announce stream`
 Starts/stops the bot from announcing users' streams in the current channel.  
 This uses Discord's streamer mode to listen on. All users in the server who use streamer mode will have their streams announced, with links to their Twitch stream in the announcement.
-#### `~reddit list`
+### `~reddit list`
 Lists all subreddits that the bot feed into the current channel
-#### `~reddit add <Subreddit(s)>`
+### `~reddit add <Subreddit(s)>`
 Starts subreddit feed(s) from all provided subreddits into the current channel.
-#### `~reddit remove <Subreddit(s)>`
+### `~reddit remove <Subreddit(s)>`
 Stops subreddit feed(s) from all provided subreddits into the current channel.
 
-### Owner Module
-All of these commands only respond to the bot's owner.
-#### `~log`
+## Owner Module
+All of these commands only respond to the bot's owner, and are largely for controlling and administrating the bot's general behavior, and are not meant for public use.
+### `~log`
 Gets the bot's log output.
-#### `~counters`
+### `~counters`
 Creates a dump of the bot's counters and sends it as a file to the current channel.
-#### `~join <server ID>`
+### `~join <server ID>`
 Scans the provided server for a valid invite link for the owner to use.
-#### `~kill`
+### `~kill`
 Shutsdown the main bot process.
-#### `~broadcast <message>`
+### `~broadcast <message>`
 Broadcasts a message to all available servers's main channel.
-#### `~stats`
+### `~stats`
 Provides runtime stats for the bot.
-#### `~rename <Name>`
+### `~rename <Name>`
 Renames the bot.
-#### `~leave <Name>`
+### `~leave <Name>`
 Makes the bot leave the current server.
-#### `~reavatar`
+### `~reavatar`
 Changes the bot's avatar. Need to provide an uploaded image or a link to an image.
-#### `~refresh`
+### `~refresh`
 Saves all current data from the current server into the bot's database.
-#### `~refresh all`
+### `~refresh all`
 Saves all current data from all available servers into the bot's database.
-#### `~blacklist user <+/-> <User>`
+### `~blacklist user <+/-> <User>`
 Adds a user to the user blacklist.
-#### `~blacklist server`
+### `~blacklist server`
 Blacklists the current server from the bot.
 
 ##Planned Commands
