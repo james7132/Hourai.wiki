@@ -1,3 +1,12 @@
+# Command Prefix
+This set of documentation assumes that the bot prefix is unchanged, and uses the `~` prefix. If it has been changed, or you wish to change it, please see [here](Configuration#Changing the bot's prefix) for more information.
+
+# Parameter Legend
+Many of the commands of the bot take parameters to control what they do. Commands parameters are separated by spaces (' '). If a parameter you are using contains a space (i.e. a name like "Bot Commander") use double quotes (") to tell the bot it is a single parameter.  
+`User(s)` - Can be a user's mention, username, nickname, user ID, or username + discriminator.  
+`Role(s)` - Can be a role's mention,  name, or ID.  
+`Channel(s)` - Can be a channel's mention,  name, or ID.
+
 ## Standard Commands
 ### `~echo <message>`
 Repeats a message in chat.
