@@ -29,6 +29,7 @@ All of the following are available configuration options within a configuration 
 
 # Evaluatable Variables
 The configuration allows for a number of evaluateable strings, where pre-defined global variables will be replaced with special values:
+
 |Variable|Replaced Values|
 |:--|:--|
 |`$author`|A mention to the original author of the source message. Only available on an event/command that came from a user message.|
