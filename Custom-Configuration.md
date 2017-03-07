@@ -27,7 +27,24 @@ channel:
 
 All of the following are available configuration options within a configuration context.
 
-# Evaluatable Variables
+## Event Handlers
+Each context can be used to respond to a set of common events that occur in each context. 
+
+|Event|Description|
+|:--|:--|
+|`on_message`|Fired each time a message is sent. If in a channel context, only fires when a message is sent in that explicit channel.|
+|`on_join`|Fired each time a member joins the server.|
+|`on_leave`|Fired each time a member leaves the server.|
+|`on_ban`|Fired each time a member is banned from the server.|
+
+## Filtering Events
+Each event has a set of filters that allow the bot to respond to only certain events.
+
+**`content`**
+
+Example:
+
+## Evaluatable Variables
 The configuration allows for a number of evaluateable strings, where pre-defined global variables will be replaced with special values:
 
 |Variable|Replaced Values|
