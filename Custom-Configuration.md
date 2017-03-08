@@ -15,7 +15,7 @@ The **Global Configuration Context** applies to the entire server. This is the r
 ```yaml
 on_message: # this on_message handler is in the global context
   execute: echo this is the global context
-channel:
+channels:
   general:
     on_message: # this on_message handler is the #general channel context
       execute: echo this is the #general channel context
