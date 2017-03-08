@@ -18,7 +18,7 @@ on_message: # this on_message handler is in the global context
 channel:
   general:
     on_message: # this on_message handler is the #general channel context
-    execute: echo this is the #general channel context
+      execute: echo this is the #general channel context
 ```
 
 All of the following are available configuration options within a configuration context.
