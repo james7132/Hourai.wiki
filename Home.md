@@ -1,8 +1,6 @@
 
 * [[Getting Started]]
-* [[Commands]]
-* [[Feeds]]
-* [[Configuration]]
-* Advanced Features
+* Features
+  * [[Commands]]
   * [[Validation]]
   * [[Escalation Ladders]]
