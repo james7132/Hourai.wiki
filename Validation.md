@@ -1,5 +1,3 @@
-# Hourai Verification
-
 Questions? Join the [Discord Server](https://discord.gg/UydKWHX) for support.
 
 The main focus of the verification feature is on isolating potentially troublesome users before they have a chance to cause chaos on servers, and provide a "herd immunity" style of protection. Upon joining a server where Hourai's verification feature is enabled, Hourai will run through a silo of criteria to determine if a user  is considered a potential issue. If the user passes all of these checks, they are given a verification role, which can be any aribtrary Discord role. Typically, the lack of this role will prevent the user from being able to see most channels in the server, but this is dependent on how the role's Discord permissions are set up.
