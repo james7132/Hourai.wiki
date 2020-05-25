@@ -3,3 +3,5 @@
 * [[Commands]]
 * [[Feeds]]
 * [[Configuration]]
+* Advanced Features
+  * [[Validation]]
