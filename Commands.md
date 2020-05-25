@@ -54,7 +54,7 @@ Server unmutes all provided users.
 ### `~deafen <User(s)>`
 **Requires:** Deafen Members (Both bot and user)  
 Server deafen all provided users.
-### `~undefen <User(s)>`
+### `~undeafen <User(s)>`
 **Requires:** Deafen Members (Both bot and user)  
 Server undeafens all provided users.
 ### `~move <src> <dst>`
