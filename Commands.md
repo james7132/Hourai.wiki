@@ -14,19 +14,15 @@ Repeats a message in chat.
 Randomly chooses one of the provided selections. Keep in mind that choices are seperate parameters, and thus follow the same [parameter rules](#Parameter Legend) as any other command.
 ### `~invite`
 Provides a link to add the bot to any server.
-### `~topic`
-Repeats the channel topic in chat.
 ### `~avatar <User(s)>`
 Provides a link to the avatar image for all provided users. Tries to get a 512x512 size image, or as large as possible.
 ### `~whois <User>`
 Provides detailed information about a member. Includes information on: 
 * User ID
-* Current nickname
-* Current game
 * Account creation date
 * Server join date
 * Number of servers the user is seen on.
-* Number of servers the user is banned from.
+* Recorded username history.
 * Avatar image
 
 ### `~serverinfo`
