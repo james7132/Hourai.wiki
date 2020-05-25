@@ -135,41 +135,9 @@ Starts/stops the bot from announcing users leaving/being kicked from the server 
 Starts/stops the bot from announcing bans from the server in the current channel.
 ### `~announce voice`
 Starts/stops the bot from announcing joining/leaving/moving users within voice channels in the current channel.
-### `~announce stream`
-Starts/stops the bot from announcing users' streams in the current channel.  
-This uses Discord's streamer mode to listen on. All users in the server who use streamer mode will have their streams announced, with links to their Twitch stream in the announcement.
 ### `~reddit list`
 Lists all subreddits that the bot feed into the current channel
 ### `~reddit add <Subreddit(s)>`
 Starts subreddit feed(s) from all provided subreddits into the current channel.
 ### `~reddit remove <Subreddit(s)>`
 Stops subreddit feed(s) from all provided subreddits into the current channel.
-
-## Owner Module
-All of these commands only respond to the bot's owner, and are largely for controlling and administrating the bot's general behavior, and are not meant for public use.
-### `~log`
-Gets the bot's log output.
-### `~counters`
-Creates a dump of the bot's counters and sends it as a file to the current channel.
-### `~join <server ID>`
-Scans the provided server for a valid invite link for the owner to use.
-### `~kill`
-Shutsdown the main bot process.
-### `~broadcast <message>`
-Broadcasts a message to all available servers's main channel.
-### `~stats`
-Provides runtime stats for the bot.
-### `~rename <Name>`
-Renames the bot.
-### `~leave <Name>`
-Makes the bot leave the current server.
-### `~reavatar`
-Changes the bot's avatar. Need to provide an uploaded image or a link to an image.
-### `~refresh`
-Saves all current data from the current server into the bot's database.
-### `~refresh all`
-Saves all current data from all available servers into the bot's database.
-### `~blacklist user <+/-> <User>`
-Adds a user to the user blacklist.
-### `~blacklist server`
-Blacklists the current server from the bot.
