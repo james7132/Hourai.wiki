@@ -1,30 +1,30 @@
 Questions? Join the [Discord Server](https://discord.gg/UydKWHX) for support.
 
-The main focus of the verification feature is on isolating potentially troublesome users before they have a chance to cause chaos on servers, and provide a "herd immunity" style of protection. Upon joining a server where Hourai's verification feature is enabled, Hourai will run through a silo of criteria to determine if a user  is considered a potential issue. If the user passes all of these checks, they are given a verification role, which can be any aribtrary Discord role. Typically, the lack of this role will prevent the user from being able to see most channels in the server, but this is dependent on how the role's Discord permissions are set up.
+The main focus of the validation feature is on isolating potentially troublesome users before they have a chance to cause chaos on servers, and provide a "herd immunity" style of protection. Upon joining a server where Hourai's validation feature is enabled, Hourai will run through a silo of criteria to determine if a user  is considered a potential issue. If the user passes all of these checks, they are given a validation role, which can be any aribtrary Discord role. Typically, the lack of this role will prevent the user from being able to see most channels in the server, but this is dependent on how the role's Discord permissions are set up.
 
-Hourai's verification process is tuned to be high precision, low recall. If configured to run automatically, the vast majority of users will not be conscious of the process. At the time of writing, of the 7,200 members on the largest server with the feature enabled, only 100 or so have needed to deal with verification (~1.38% of the population). 
+Hourai's validation process is tuned to be high precision, low recall. If configured to run automatically, the vast majority of users will not be conscious of the process. At the time of writing, of the 7,200 members on the largest server with the feature enabled, only 100 or so have needed to deal with validation (~1.38% of the population). 
 
-Part of the verification process includes cross-checks against the banlists of other servers that Hourai is on. This provides a form of herd-immunity by failing to verify users that have been banned from other servers. To prevent potential abuse, Hourai only sources ban information from servers with more than 150 members. This number is subject to change, ignores bot users, and servers may be excluded based on the discretion of the bot maintainer(s). This also pulls the ban reason for why the user was banned to provide additional context. Thus to help other servers, if you are banning users from your server, be sure to provide a verbose and descriptive reason for why they are being banned. This banlist is internally refreshed every few minutes, so it may not be up to date in realtime. To avoid providing this information to Hourai, disable the Ban Members permission for the bot.
+Part of the validation process includes cross-checks against the banlists of other servers that Hourai is on. This provides a form of herd-immunity by failing to verify users that have been banned from other servers. To prevent potential abuse, Hourai only sources ban information from servers with more than 150 members. This number is subject to change, ignores bot users, and servers may be excluded based on the discretion of the bot maintainer(s). This also pulls the ban reason for why the user was banned to provide additional context. Thus to help other servers, if you are banning users from your server, be sure to provide a verbose and descriptive reason for why they are being banned. This banlist is internally refreshed every few minutes, so it may not be up to date in realtime. To avoid providing this information to Hourai, disable the Ban Members permission for the bot.
 
-## Enabling Verification
+## Enabling Validation 
 
-NOTE: If you only want Hourai to provide verification context, and not peform automatic verification, you only need to do steps 3 and 4. This is useful if you don't want to lockdown your server, or if you want to manually verify all incoming users regardless of automatic verification status.
+NOTE: If you only want Hourai to provide validation context, and not perform automatic validation, you only need to do steps 3 and 4. This is useful if you don't want to lockdown your server, or if you want to manually verify all incoming users regardless of automatic validation status.
 
-### Step 1: Creating a Verifed Role
+### Step 1: Creating a Validation Role
 
-Create a new role, name it whatever you feel like. Common names include "Verified", checkmarks, etc. Make sure it mirrors all of the permissions the @everyone role has, because at the end of this, the new verification role will be replacing the @everyone role.
+Create a new role, name it whatever you feel like. Common names include "Verified", checkmarks, etc. Make sure it mirrors all of the permissions the @everyone role has, because at the end of this, the new validation role will be replacing the @everyone role.
 
 ### Step 2: Creating a Landing Channel
 
-This is a channel visible only to unverified users. Create a text channel and deny read and send permissions to the @everyone role, along with overrides for the verification role that do allow for it. This makes it the only channel visible to unverified users. You may want to explicitly deny embed permissions to avoid unverified users from spamming the channel. Ensure that mods and admins have access to this channel, as it will be used as an isolation area for interacting with unverified users.
+This is a channel visible only to unverified users. Create a text channel and deny read and send permissions to the @everyone role, along with overrides for the validation role that do allow for it. This makes it the only channel visible to unverified users. You may want to explicitly deny embed permissions to avoid unverified users from spamming the channel. Ensure that mods and admins have access to this channel, as it will be used as an isolation area for interacting with unverified users.
 
-It's recommended to leave a message in that channel that prompts new joins to answer some preliminary questions. This avoids letting scraping user boots, which usually do not interact with people in text chat, through the verfication process.
+It's recommended to leave a message in that channel that prompts new joins to answer some preliminary questions. This avoids letting scraping user boots, which usually do not interact with people in text chat, through the validation process.
 
 You may need someone to test this permission scheme before proceeding.
 
-### Step 3: Enabling Verification
+### Step 3: Enabling Validation 
 
-Enable verification with the followig command and the created verification role.
+Enable validation with the following command and the created validation role.
 
 ```
 ~validation setup <role>
@@ -32,15 +32,25 @@ Enable verification with the followig command and the created verification role.
 
 If you don't want to lockdown your server, omit the role from the command.
 
-### Step 4: Setting up a Verification Log (Optional)
+### Step 4: Setting up a Validation Log (Optional)
 
-This is an optional but highly recommended step. To get a better understanding of why Hourai rejected a user, it is useful to set up a modlog channel where Hourai can output the verification details. Either create a text channel or use a prexisting one with the following command to set the modlog for your server:
+This is an optional but highly recommended step. To get a better understanding of why Hourai rejected a user, it is useful to set up a modlog channel where Hourai can output the validation details. Either create a text channel or use a preexisting one with the following command to set the modlog for your server:
 
 ```
 ~setmodlog <channel>
 ```
 
-This will output detailed information regarding the verification results of every new user that joins the server.
+This will output detailed information regarding the validation results of every new user that joins the server.
+
+Normal users will appear as follows:
+
+![](https://i.imgur.com/Aj5tLtW.png)
+
+Users that fail verification will have a log message like this:
+
+![](https://i.imgur.com/c7yKQ85.png)
+
+These messages will also [[ping one random online moderator|Finding Moderators]] to try to verify the user that has joined the server. If no moderator is online, it will instead ping the server owner.
 
 ### Step 3: Propagating the Verified Role
 
