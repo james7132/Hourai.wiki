@@ -2,5 +2,5 @@
 * [[Home]]
 * [[Getting Started]]
 * [[Commands]]
-* [[Feeds]]
-* [[Configuration]]
+* [[Escalation Ladder]]
+* [[Automation]]
