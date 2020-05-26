@@ -85,6 +85,9 @@ It is suggested to give new joins the benefit of the doubt when doing manual ver
  * User's username and username history.
  * Potential reasons for rejection.
 
+## Lockdowns
+Sometimes, it's necessary to lock down the server to prevent all new people joining from interacting in the server proper. To temporarily lockdown a server, use the `~validation lockdown <time>` command. This will force all validations to be manual until the time passes. This lockdown is either lifted as the time expires, or manually via `~validation lockdown lift`. This can be useful when the server is being raided.
+
 ## Appendix: Verification Criteria
 
 It was originally planned to have these criteria configurable, but for now it's hard-coded and cannot be changed on a per-server basis. In the future this may change.
