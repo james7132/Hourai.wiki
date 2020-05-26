@@ -3,4 +3,5 @@
 * Features
   * [[Commands]]
   * [[Validation]]
-  * [[Escalation Ladders]]
+  * [[Escalation Ladder]]
+  * [[Automation]]
